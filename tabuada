@@ -1,0 +1,9 @@
+<?php
+$max = 10;
+for($tabuada = 1; $tabuada <= $max; $tabuada ++){    
+   for($multiplicador = 1; $multiplicador <= $max; $multiplicador++){
+                $resultado = $tabuada * $multiplicador;
+                echo "$tabuada * $multiplicador = $resultado\n";
+   }
+}
+?>
