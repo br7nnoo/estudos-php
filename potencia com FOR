@@ -1,0 +1,10 @@
+<?php
+ 
+$base = 4;
+
+for($elevado = 0; $elevado <= 10; $elevado ++){
+     $valor = $base ** $elevado;
+     echo "$base^$elevado = $valor\n";
+}
+
+?>
