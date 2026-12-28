@@ -1,0 +1,15 @@
+<?php
+ 
+$valor0 = 0;
+$valor1 = 1;
+$aux;
+echo "$valor0\n";
+echo "$valor1\n";
+for($rodada = 0; $rodada <= 10; $rodada ++){
+          $aux = $valor0 + $valor1;
+          echo "$aux\n";
+          $valor0 = $valor1;
+          $valor1 = $aux;
+}
+
+?>
