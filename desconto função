@@ -1,0 +1,12 @@
+<?php
+
+
+function calcularDesconto($precoOrigibal, $porcentagemDesconto){
+   $valor_desconto = $precoOrigibal * ($porcentagemDesconto / 100);
+   $valor_pagamento = $precoOrigibal - $valor_desconto;
+   echo "com o desconto de $valor_desconto o valor a ser pago será de $valor_pagamento reais\n";
+}
+
+calcularDesconto(350, 20);
+calcularDesconto(199, 15);
+?>
