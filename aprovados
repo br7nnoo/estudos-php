@@ -1,0 +1,32 @@
+<?php
+
+$alunos = [
+    [
+        "aluno" => "Vitoria",
+        "nota" =>  55
+    ],
+    [
+        "aluno" => "Christian",
+        "nota" => 70
+    ],
+    [
+        "aluno" => "Guilherme",
+        "nota" => 43
+    ],
+    [
+        "aluno" => "Barbara",
+        "nota" => 91
+    ]
+];
+
+function aprovados($alunos){
+    foreach($alunos as $aluno){
+        if($aluno["nota"] > 60){
+            echo "Aprovado: {$aluno['aluno']}\n";
+        }
+    }
+}
+
+aprovados($alunos);
+
+?>
