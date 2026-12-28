@@ -1,0 +1,18 @@
+<?php
+ 
+ $valor0 = 0;
+ $valor1 = 1;
+ $aux = 1;
+ $rodada = 0;
+ echo "$valor0\n";
+ echo "$valor1\n";
+ 
+ while($rodada <= 10){
+      $aux2 = $aux;
+      echo "$aux2\n";
+     $aux = $aux + $valor1;
+     $valor1 = $aux2;
+     
+      $rodada ++;
+
+ }

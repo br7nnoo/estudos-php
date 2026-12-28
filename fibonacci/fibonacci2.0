@@ -1,0 +1,19 @@
+<?php
+ https://github.com/br7nnoo/fibonacci/tree/main
+ $valor0 = 0;
+ $valor1 = 1;
+ $aux ;
+ $rodada = 0;
+ echo "$valor0\n";
+ echo "$valor1\n";
+ 
+ while($rodada <= 7){
+     $aux = $valor0 + $valor1;
+     echo "$aux\n";
+     $valor0 = $valor1;
+     $valor1 = $aux;
+     $rodada ++;
+
+ }
+ 
+?>
