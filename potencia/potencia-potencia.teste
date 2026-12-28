@@ -1,0 +1,12 @@
+<?php
+ 
+echo "Escolha a base e o numero que ele esta elevado!\n";
+$elevado = readline();
+$base = readline();
+
+
+while($elevado<= 8){
+        $valor= $base ** $elevado;
+        echo "$base^$elevado = $valor\n";
+        $elevado ++;
+}
