@@ -1,0 +1,31 @@
+<?php
+
+
+function calcularTotal($precoProduto, $regiao){
+  
+   if($regiao == "Sudeste"){
+      $regiao = 10;
+      $resultado = $precoProduto + $regiao;
+      echo "o preço a pagar será de $resultado\n";
+   }else if($regiao == "Sul"){
+      $regiao = 15;  
+      $resultado = $precoProduto + $regiao;
+      echo "o preço a pagar será de $resultado\n";
+   }else if($regiao == "Centro Oeste"){
+      $regiao = 20;
+      $resultado = $precoProduto + $regiao;
+      echo "o preço a pagar será de $resultado\n";
+   }else if($regiao == "Norte"){
+      $regiao = 25;
+      $resultado = $precoProduto + $regiao;
+      echo "o preço a pagar será de $resultado\n";
+   }else if($regiao == "Nordeste"){
+      $regiao = 30;
+      $resultado == $precoProduto + $regiao;
+      echo "o preço a pagar será de $resultado\n";
+   }
+}
+
+calcularTotal(350, "Norte");
+calcularTotal(350, "Sul");
+?>
